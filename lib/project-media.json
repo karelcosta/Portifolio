@@ -1,0 +1,171 @@
+[
+  {
+    "id": "boitata",
+    "media": []
+  },
+  {
+    "id": "duckhunt",
+    "media": [
+      {
+        "src": "/assets/projects/duckhunt/DuckHuntCrrosRoadCapa.png",
+        "type": "image",
+        "label": "DuckHuntCrrosRoadCapa"
+      }
+    ]
+  },
+  {
+    "id": "tiete",
+    "media": [
+      {
+        "src": "/assets/projects/tiete/cameowrao.png",
+        "type": "image",
+        "label": "cameowrao"
+      },
+      {
+        "src": "/assets/projects/tiete/cameowraoEnemy.png",
+        "type": "image",
+        "label": "cameowraoEnemy"
+      },
+      {
+        "src": "/assets/projects/tiete/camewrao.png",
+        "type": "image",
+        "label": "camewrao"
+      },
+      {
+        "src": "/assets/projects/tiete/camewraoEnemy.png",
+        "type": "image",
+        "label": "camewraoEnemy"
+      },
+      {
+        "src": "/assets/projects/tiete/Captura de tela 2025-10-07 142728.png",
+        "type": "image",
+        "label": "Captura de tela 2025-10-07 142728"
+      },
+      {
+        "src": "/assets/projects/tiete/Captura de tela 2025-10-07 142909.png",
+        "type": "image",
+        "label": "Captura de tela 2025-10-07 142909"
+      },
+      {
+        "src": "/assets/projects/tiete/Captura de tela 2025-10-07 142924.png",
+        "type": "image",
+        "label": "Captura de tela 2025-10-07 142924"
+      },
+      {
+        "src": "/assets/projects/tiete/Captura de tela 2025-10-07 143224.png",
+        "type": "image",
+        "label": "Captura de tela 2025-10-07 143224"
+      },
+      {
+        "src": "/assets/projects/tiete/Captura de tela 2025-10-07 145040.png",
+        "type": "image",
+        "label": "Captura de tela 2025-10-07 145040"
+      },
+      {
+        "src": "/assets/projects/tiete/Captura de tela 2025-10-07 145155.png",
+        "type": "image",
+        "label": "Captura de tela 2025-10-07 145155"
+      },
+      {
+        "src": "/assets/projects/tiete/catfish.png",
+        "type": "image",
+        "label": "catfish"
+      },
+      {
+        "src": "/assets/projects/tiete/catfishEnemy.png",
+        "type": "image",
+        "label": "catfishEnemy"
+      },
+      {
+        "src": "/assets/projects/tiete/game.png",
+        "type": "image",
+        "label": "game"
+      },
+      {
+        "src": "/assets/projects/tiete/img1.png",
+        "type": "image",
+        "label": "img1"
+      },
+      {
+        "src": "/assets/projects/tiete/img2.png",
+        "type": "image",
+        "label": "img2"
+      },
+      {
+        "src": "/assets/projects/tiete/map.png",
+        "type": "image",
+        "label": "map"
+      },
+      {
+        "src": "/assets/projects/tiete/stincat.png",
+        "type": "image",
+        "label": "stincat"
+      },
+      {
+        "src": "/assets/projects/tiete/stincatEnemy.png",
+        "type": "image",
+        "label": "stincatEnemy"
+      },
+      {
+        "src": "/assets/projects/tiete/tentacle.png",
+        "type": "image",
+        "label": "tentacle"
+      },
+      {
+        "src": "/assets/projects/tiete/tentacle2.png",
+        "type": "image",
+        "label": "tentacle2"
+      },
+      {
+        "src": "/assets/projects/tiete/TiETeCameowraoExplosion.mp4",
+        "type": "video",
+        "label": "TiETeCameowraoExplosion"
+      },
+      {
+        "src": "/assets/projects/tiete/TiETeCapa.png",
+        "type": "image",
+        "label": "TiETeCapa"
+      },
+      {
+        "src": "/assets/projects/tiete/TiETeGame.mp4",
+        "type": "video",
+        "label": "TiETeGame"
+      },
+      {
+        "src": "/assets/projects/tiete/TiETeTentacle.mp4",
+        "type": "video",
+        "label": "TiETeTentacle"
+      },
+      {
+        "src": "/assets/projects/tiete/TiETeTurtleMovement.mp4",
+        "type": "video",
+        "label": "TiETeTurtleMovement"
+      },
+      {
+        "src": "/assets/projects/tiete/turtle.png",
+        "type": "image",
+        "label": "turtle"
+      },
+      {
+        "src": "/assets/projects/tiete/turtleAltar.png",
+        "type": "image",
+        "label": "turtleAltar"
+      },
+      {
+        "src": "/assets/projects/tiete/turtleAltarComplet.png",
+        "type": "image",
+        "label": "turtleAltarComplet"
+      },
+      {
+        "src": "/assets/projects/tiete/turtleAltarEnemy.png",
+        "type": "image",
+        "label": "turtleAltarEnemy"
+      },
+      {
+        "src": "/assets/projects/tiete/turtleEnemy.png",
+        "type": "image",
+        "label": "turtleEnemy"
+      }
+    ]
+  }
+]
