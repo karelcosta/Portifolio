@@ -2,13 +2,13 @@
 
 import Image from 'next/image';
 import { useEffect, useRef, useState } from 'react';
-import { assetUrl, projects, getProjectSections, type Project, type ProjectMedia } from '@/lib/projects';
+import { assetUrl, projects, type Project, type ProjectMedia } from '@/lib/projects';
 
-function Media({ item, title }: { item: ProjectMedia; title: string }) {
+function Media({ item, title }: { item: ProjectMedia & { poster?: string }; title: string }) {
   return (
     <figure>
       {item.type === 'video' ? (
-        <video controls playsInline preload="none" aria-label={`${title} — ${item.label}`}>
+        <video controls playsInline poster={item.poster ? assetUrl(item.poster) : undefined} preload="none" aria-label={`${title} — ${item.label}`}>
           <source src={assetUrl(item.src)} type={item.src.endsWith('.webm') ? 'video/webm' : 'video/mp4'} />
           Seu navegador não suporta este vídeo. <a href={assetUrl(item.src)}>Baixar vídeo</a>
         </video>
@@ -47,33 +47,43 @@ function ProjectDialog({ project, onClose }: { project: Project; onClose: () => 
       }}
       onClick={(event) => { if (event.target === event.currentTarget) dialogRef.current?.close(); }}>
       <div className="project-dialog-shell">
-        <header className="project-dialog-bar">
-          <span>{project.platform === 'mobile' ? 'JOGO MOBILE' : 'JOGO PARA PC'}</span>
-          <button type="button" autoFocus onClick={() => dialogRef.current?.close()} aria-label="Fechar detalhes do projeto">Fechar <span aria-hidden="true">×</span></button>
-        </header>
-        <section className={`project-intro project-intro--${project.platform}`}>
-          <div className={project.platform === 'mobile' ? 'project-phone' : 'project-desktop-image'}>
-            <Image src={assetUrl(project.cover)} alt={`Capa de ${project.title}`} fill sizes="(max-width: 760px) 90vw, 1100px" style={{ objectFit: 'contain' }} />
-          </div>
-          <div className="project-intro-copy">
-            <p className="eyebrow">{project.category} / {project.platform === 'mobile' ? 'MOBILE' : 'PC'}</p>
+        <button className="project-dialog-close" type="button" autoFocus onClick={() => dialogRef.current?.close()} aria-label="Fechar detalhes do projeto">×</button>
+        <aside className="project-summary">
+          <Image src={assetUrl(project.cover)} alt="" fill sizes="(max-width: 760px) 96vw, 35vw" style={{ objectFit: 'cover' }} />
+          <div className="project-summary-copy">
+            <div className="project-badges">
+              <span>{project.engine}</span>
+              <span>{project.platform === 'both' ? 'PC / Mobile' : project.platform === 'mobile' ? 'Mobile' : 'PC'}</span>
+              <span>{project.dimension}</span>
+            </div>
             <h2 id="project-dialog-title">{project.title}</h2>
+            <p className="project-genre">{project.category}</p>
             <p className="project-synopsis">{project.description}</p>
-            <p className="project-scroll-hint">Role para explorar o projeto</p>
           </div>
-        </section>
-        <div className="project-details">
-          {getProjectSections(project).map((section, index) => (
-            <section className={`project-detail${index % 2 ? ' project-detail--reverse' : ''}`} key={section.title}>
-              <div className="project-detail-media project-media">
-                {section.media.map((item) => <Media key={item.src} item={item} title={project.title} />)}
-              </div>
-              <div className="project-detail-copy">
-                <h3>{section.title}</h3>
-                <p>{section.description}</p>
+        </aside>
+        <div className="project-content-scroll" tabIndex={0} role="region" aria-label={'Detalhes de ' + project.title}>
+          <div className="project-content-heading">EXPLORE O PROJETO</div>
+          <div className="project-content-cards">
+            <section className="project-featured" aria-label="Mídia em destaque"><Media item={project.featured} title={project.title} /></section>
+            <section className="project-about" aria-labelledby="project-about-title">
+              <h3 id="project-about-title">Sobre o jogo</h3><p>{project.about}</p>
+            </section>
+            <section aria-labelledby="project-gallery-title">
+              <h3 id="project-gallery-title" className="project-gallery-heading">Galeria</h3>
+              <div className="project-image-grid">
+                {project.media.filter((item) => item.type === 'image' && item.src !== project.featured.src).map((item) => <Media key={item.src} item={item} title={project.title} />)}
               </div>
             </section>
-          ))}
+            {(project.links?.download || project.links?.github) && (
+              <footer className="project-links">
+                <h3>Explore mais</h3>
+                <div>
+                  {project.links.download && <a href={project.links.download} target="_blank" rel="noopener noreferrer">Jogar / baixar o jogo</a>}
+                  {project.links.github && <a href={project.links.github} target="_blank" rel="noopener noreferrer">Ver no GitHub</a>}
+                </div>
+              </footer>
+            )}
+          </div>
         </div>
       </div>
     </dialog>

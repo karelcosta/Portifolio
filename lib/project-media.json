@@ -1,21 +1,67 @@
 [
   {
     "id": "boitata",
-    "media": []
+    "media": [
+      {
+        "src": "/assets/projects/boitata/BoitataMainfirstimage.webp",
+        "type": "image",
+        "label": "Boitatá e a defesa da floresta"
+      },
+      {
+        "src": "/assets/projects/boitata/BoitataSecondImage.webp",
+        "type": "image",
+        "label": "Exploração e coleta de recursos"
+      },
+      {
+        "src": "/assets/projects/boitata/BoitataThirdImage.webp",
+        "type": "image",
+        "label": "Defesa do território"
+      }
+    ]
   },
   {
     "id": "duckhunt",
     "media": [
       {
-        "src": "/assets/projects/duckhunt/DuckHuntCrrosRoadCapa.png",
+        "src": "/assets/projects/duckhunt/DuckHuntCrossyRoadMainImage.webp",
         "type": "image",
-        "label": "DuckHuntCrrosRoadCapa"
+        "label": "Apresentação de Duck Hunt Crossy Road"
+      },
+      {
+        "src": "/assets/projects/duckhunt/DuckHuntCrossyRoadSecondImage.webp",
+        "type": "image",
+        "label": "Percurso pela floresta"
+      },
+      {
+        "src": "/assets/projects/duckhunt/DuckHuntCrossyRoadThirdImage.webp",
+        "type": "image",
+        "label": "Patos e obstáculos no caminho"
       }
     ]
   },
   {
     "id": "tiete",
     "media": [
+      {
+        "src": "/assets/projects/tiete/BubbleShaderPoster.webp",
+        "type": "image",
+        "label": "Efeito visual de bolhas"
+      },
+      {
+        "src": "/assets/projects/tiete/Capa.webp",
+        "type": "image",
+        "label": "Arte de apresentação de Ti & Tê"
+      },
+      {
+        "src": "/assets/projects/tiete/GameplayPoster.webp",
+        "type": "image",
+        "label": "Estratégia e unidades em ação"
+      },
+      {
+        "src": "/assets/projects/tiete/TiETeMain.webp",
+        "type": "image",
+        "label": "Visão geral de Ti & Tê"
+      },
       {
         "src": "/assets/projects/tiete/cameowrao.png",
         "type": "image",
