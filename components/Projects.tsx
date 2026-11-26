@@ -4,7 +4,7 @@ import Image from 'next/image';
 import { useEffect, useRef, useState } from 'react';
 import { assetUrl, projects, type Project, type ProjectMedia } from '@/lib/projects';
 
-function Media({ item, title }: { item: ProjectMedia & { poster?: string }; title: string }) {
+function Media({ item, title, onOpen }: { item: ProjectMedia & { poster?: string }; title: string; onOpen: (item: ProjectMedia) => void }) {
   return (
     <figure>
       {item.type === 'video' ? (
@@ -13,18 +13,45 @@ function Media({ item, title }: { item: ProjectMedia & { poster?: string }; titl
           Seu navegador não suporta este vídeo. <a href={assetUrl(item.src)}>Baixar vídeo</a>
         </video>
       ) : (
-        <a href={assetUrl(item.src)} target="_blank" rel="noreferrer" aria-label={`Ampliar ${item.label}`}>
-          <div className="gallery-image">
+        <button type="button" className="gallery-open" onClick={() => onOpen(item)} aria-label={`Ampliar ${item.label}`}>
+          <span className="gallery-image">
             <Image src={assetUrl(item.src)} alt={`${title} — ${item.label}`} fill sizes="(max-width: 760px) 85vw, 480px" style={{ objectFit: 'contain' }} />
-          </div>
-        </a>
+          </span>
+        </button>
       )}
     </figure>
   );
 }
 
+function ImageLightbox({ item, title, onClose }: { item: ProjectMedia; title: string; onClose: () => void }) {
+  const dialogRef = useRef<HTMLDialogElement>(null);
+
+  useEffect(() => {
+    const dialog = dialogRef.current!;
+    dialog.showModal();
+    return () => dialog.close();
+  }, []);
+
+  return (
+    <dialog ref={dialogRef} className="image-lightbox" aria-label={`${title} — ${item.label}`}
+      onClose={(event) => {
+        event.stopPropagation();
+        if (!dialogRef.current?.open) onClose();
+      }}
+      onClick={(event) => {
+        event.stopPropagation();
+        // Fecha ao clicar em qualquer lugar fora da imagem.
+        if (!(event.target instanceof HTMLImageElement)) dialogRef.current?.close();
+      }}>
+      <button className="image-lightbox-close" type="button" autoFocus onClick={() => dialogRef.current?.close()} aria-label="Fechar imagem">×</button>
+      <Image src={assetUrl(item.src)} alt={`${title} — ${item.label}`} width={1920} height={1080} sizes="100vw" />
+    </dialog>
+  );
+}
+
 function ProjectDialog({ project, onClose }: { project: Project; onClose: () => void }) {
   const dialogRef = useRef<HTMLDialogElement>(null);
+  const [openImage, setOpenImage] = useState<ProjectMedia | null>(null);
 
   useEffect(() => {
     const dialog = dialogRef.current!;
@@ -64,14 +91,14 @@ function ProjectDialog({ project, onClose }: { project: Project; onClose: () => 
         <div className="project-content-scroll" tabIndex={0} role="region" aria-label={'Detalhes de ' + project.title}>
           <div className="project-content-heading">EXPLORE O PROJETO</div>
           <div className="project-content-cards">
-            <section className="project-featured" aria-label="Mídia em destaque"><Media item={project.featured} title={project.title} /></section>
+            <section className="project-featured" aria-label="Mídia em destaque"><Media item={project.featured} title={project.title} onOpen={setOpenImage} /></section>
             <section className="project-about" aria-labelledby="project-about-title">
               <h3 id="project-about-title">Sobre o jogo</h3><p>{project.about}</p>
             </section>
             <section aria-labelledby="project-gallery-title">
               <h3 id="project-gallery-title" className="project-gallery-heading">Galeria</h3>
               <div className="project-image-grid">
-                {project.media.filter((item) => item.type === 'image' && item.src !== project.featured.src).map((item) => <Media key={item.src} item={item} title={project.title} />)}
+                {project.media.filter((item) => item.type === 'image' && item.src !== project.featured.src).map((item) => <Media key={item.src} item={item} title={project.title} onOpen={setOpenImage} />)}
               </div>
             </section>
             {(project.links?.download || project.links?.github) && (
@@ -86,6 +113,7 @@ function ProjectDialog({ project, onClose }: { project: Project; onClose: () => 
           </div>
         </div>
       </div>
+      {openImage && <ImageLightbox item={openImage} title={project.title} onClose={() => setOpenImage(null)} />}
     </dialog>
   );
 }
