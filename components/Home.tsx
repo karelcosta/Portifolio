@@ -55,8 +55,6 @@ export default function Home() {
 
         <section id="informacoes" className="information">
           <div className="section-nav">
-            <span className="section-caption">UM POUCO DO MEU UNIVERSO</span>
-
             <div role="tablist" aria-label="Conteúdo do portfólio">
               {navigationTabs.map((tab, index) => (
                 <button
@@ -77,10 +75,6 @@ export default function Home() {
                 </button>
               ))}
             </div>
-
-            <span className="nav-arrow" aria-hidden="true">
-              ↙
-            </span>
           </div>
 
           <div
@@ -94,21 +88,14 @@ export default function Home() {
               
               <>
                 <div className="section-heading">
-                  <p className="eyebrow">02 / PROJETOS</p>
-                  <h2>
-                    Do conceito<br />
-                    à experiência.
-                  </h2>
-                  <p className="muted">
-                    Jogos, personagens e experiências em movimento.
-                  </p>
+                  <p className="eyebrow">01 / PROJETOS</p>
                 </div>
                 <Projects />
               </>
             ) : (
               <>
                 <div className="section-heading">
-                  <p className="eyebrow">01 / SOBRE MIM</p>
+                  <p className="eyebrow">02 / SOBRE MIM</p>
                   <h2>{portfolio.introduction}</h2>
                 </div>
 

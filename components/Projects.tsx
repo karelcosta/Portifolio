@@ -118,12 +118,32 @@ function ProjectDialog({ project, onClose }: { project: Project; onClose: () => 
   );
 }
 
+const filters = [
+  { id: 'all', label: 'Todos' },
+  { id: '2D', label: '2D' },
+  { id: '3D', label: '3D' },
+] as const;
+
+type FilterId = (typeof filters)[number]['id'];
+
 export default function Projects() {
   const [selectedProject, setSelectedProject] = useState<Project | null>(null);
+  const [filter, setFilter] = useState<FilterId>('all');
+  const matchesFilter = (project: Project, id: FilterId) => id === 'all' || project.dimension === id;
+  const visibleProjects = projects.filter((project) => matchesFilter(project, filter));
+
   return (
     <>
+      <div className="project-filters" role="group" aria-label="Filtrar projetos">
+        {filters.map(({ id, label }) => (
+          <button key={id} type="button" aria-pressed={filter === id} onClick={() => setFilter(id)}>
+            {label}
+            <span>{projects.filter((project) => matchesFilter(project, id)).length}</span>
+          </button>
+        ))}
+      </div>
       <div className="projects">
-        {projects.map((project) => (
+        {visibleProjects.map((project) => (
           <article key={project.id}>
             <button type="button" className="project-card" aria-haspopup="dialog" aria-label={`Explorar ${project.title}`} onClick={() => setSelectedProject(project)}>
               <Image src={assetUrl(project.cover)} alt="" fill sizes="(max-width: 760px) 88vw, 42vw" style={{ objectFit: 'cover' }} />
