@@ -9,6 +9,8 @@ export function assetUrl(path: string) {
 }
 
 type ProjectDetails = {
+  // false esconde o projeto do portfólio (grade, filtros e contagens).
+  visible: boolean;
   id: string; title: string; category: string; platform: 'mobile' | 'pc' | 'both';
   engine: string; dimension: string; description: string; number: string;
   cover: string; introImage: string; about: string;
@@ -17,6 +19,7 @@ type ProjectDetails = {
 };
 const projectDetails: ProjectDetails[] = [
   {
+    visible: true,
     id: 'duckhunt',
     about: 'Atravesse uma floresta cheia de obstáculos, colete itens e encontre uma rota segura enquanto os patos tentam se vingar. Cada partida tem um terreno gerado proceduralmente, com busca de caminhos que garante ao menos uma passagem possível. Pensado para dispositivos móveis, o jogo também permite acionar a caça por comandos de voz.',
 featured: { src: '/assets/projects/duckhunt/DuckHuntCrossyRoadMainImage.webp', type: 'image', label: 'Duck Hunt Crossy Road em destaque' },
@@ -31,6 +34,7 @@ featured: { src: '/assets/projects/duckhunt/DuckHuntCrossyRoadMainImage.webp', t
     introImage: '/assets/projects/duckhunt/DuckHuntCrossyRoadSecondImage.webp',
   },
   {
+    visible: true,
     id: 'boitata',
     about: 'Durante o dia, explore a floresta, colete recursos, recrute animais aliados e melhore o totem principal. À noite, use habilidades táticas para defender o território dos lenhadores. Desenvolvido em colaboração com a Blueberry Turtle durante a GameJam+, Boitatá combina folclore brasileiro, gestão de recursos e tower defense, com inspiração na série Kingdom.',
 featured: { src: '/assets/projects/boitata/BoitataMainfirstimage.webp', type: 'image', label: 'Boitatá em destaque' },
@@ -46,6 +50,7 @@ links: { download: 'https://boitatawr.itch.io/boitata' },
     introImage: '/assets/projects/boitata/BoitataMainfirstimage.webp',
   },
   {
+    visible: true,
     id: 'tiete',
     about: 'Colete recursos e amplie seu exército para destruir a base adversária. As unidades usam o NavMesh da Unity para navegar pelo cenário. A câmera oferece controles por clique e teclado, zoom suave e rotação de 360 graus para acompanhar a batalha e planejar os movimentos.',
 featured: { src: '/assets/projects/tiete/TiETeGame.mp4', type: 'video', label: 'Gameplay de Ti & Tê', poster: '/assets/projects/tiete/GameplayPoster.webp' },
@@ -62,7 +67,7 @@ featured: { src: '/assets/projects/tiete/TiETeGame.mp4', type: 'video', label: '
 ];
 
 // Associa os dados de cada projeto aos arquivos de mídia cadastrados no JSON.
-export const projects = projectDetails.map((project) => ({
+export const projects = projectDetails.filter((project) => project.visible).map((project) => ({
   ...project,
   media: mediaGroups.find((group) => group.id === project.id)?.media || [],
 }));
