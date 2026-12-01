@@ -213,5 +213,50 @@
         "label": "turtleEnemy"
       }
     ]
+  },
+  {
+    "id": "helixrush",
+    "media": [
+      {
+        "src": "/assets/projects/helixrush/HelixRushCyber.webp",
+        "type": "image",
+        "label": "Mundo cyberpunk"
+      },
+      {
+        "src": "/assets/projects/helixrush/HelixRushMenu.webp",
+        "type": "image",
+        "label": "Tela inicial na fortaleza medieval"
+      },
+      {
+        "src": "/assets/projects/helixrush/HelixRushFantasy.webp",
+        "type": "image",
+        "label": "Mundo de fantasia"
+      },
+      {
+        "src": "/assets/projects/helixrush/HelixRushVR.webp",
+        "type": "image",
+        "label": "Mundo de realidade virtual"
+      },
+      {
+        "src": "/assets/projects/helixrush/HelixRushSteam.webp",
+        "type": "image",
+        "label": "Mundo steampunk"
+      },
+      {
+        "src": "/assets/projects/helixrush/HelixRushChem.webp",
+        "type": "image",
+        "label": "Mundo do laboratório químico"
+      },
+      {
+        "src": "/assets/projects/helixrush/HelixRushClassic.webp",
+        "type": "image",
+        "label": "Mundo clássico"
+      },
+      {
+        "src": "/assets/projects/helixrush/HelixRushRush.webp",
+        "type": "image",
+        "label": "Rush ativado na transição entre mundos"
+      }
+    ]
   }
 ]

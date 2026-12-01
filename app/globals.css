@@ -815,6 +815,12 @@ footer h2 span {
 .project-gallery-heading { padding: 6px 4px; }
 .project-image-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
 .project-image-grid .gallery-image { position: relative; aspect-ratio: 4 / 3; background: #0c100c; border: 1px solid var(--line); border-radius: 10px; overflow: hidden; }
+.project-video-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
+.project-video-card { display: flex; flex-direction: column; border: 1px solid var(--line); border-radius: 12px; background: #1b201a; overflow: hidden; }
+.project-video-card video { display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: contain; background: #080b09; }
+.project-video-card figcaption { display: grid; gap: 6px; padding: 14px 16px 16px; }
+.project-video-card strong { font-size: 16px; font-weight: 500; color: #e1e7dc; }
+.project-video-card span { font-size: 14px; line-height: 1.6; color: #c1c9bc; }
 .gallery-open { display: block; width: 100%; padding: 0; border: 0; border-radius: 10px; background: none; cursor: zoom-in; }
 .gallery-open .gallery-image { display: block; }
 .image-lightbox { width: 100vw; height: 100dvh; max-width: none; max-height: none; margin: 0; padding: clamp(16px, 4vw, 56px); border: 0; background: transparent; place-items: center; overflow: hidden; }
@@ -839,4 +845,5 @@ footer h2 span {
   .project-content-heading { padding: 20px; }
   .project-content-cards { padding: 12px; }
   .project-about, .project-links { padding: 20px; }
+  .project-video-grid { grid-template-columns: 1fr; }
 }

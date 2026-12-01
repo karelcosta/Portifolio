@@ -15,6 +15,8 @@ type ProjectDetails = {
   engine: string; dimension: string; description: string; number: string;
   cover: string; introImage: string; about: string;
   featured: { src: string; type: 'image' | 'video'; label: string; poster?: string };
+  // Vídeos extras exibidos entre "Sobre o jogo" e a galeria, cada um com uma descrição curta.
+  videos?: { src: string; title: string; description: string; poster?: string }[];
   links?: { download?: string; github?: string };
 };
 const projectDetails: ProjectDetails[] = [
@@ -54,6 +56,11 @@ links: { download: 'https://boitatawr.itch.io/boitata' },
     id: 'tiete',
     about: 'Colete recursos e amplie seu exército para destruir a base adversária. As unidades usam o NavMesh da Unity para navegar pelo cenário. A câmera oferece controles por clique e teclado, zoom suave e rotação de 360 graus para acompanhar a batalha e planejar os movimentos.',
 featured: { src: '/assets/projects/tiete/TiETeGame.mp4', type: 'video', label: 'Gameplay de Ti & Tê', poster: '/assets/projects/tiete/GameplayPoster.webp' },
+videos: [
+  { src: '/assets/projects/tiete/TiETeTurtleMovement.mp4', title: 'Movimento da tartaruga', description: 'A tartaruga percorre a ilha usando o NavMesh, contornando rochas e obstáculos entre as duas bases.', poster: '/assets/projects/tiete/TiETeTurtleMovementPoster.webp' },
+  { src: '/assets/projects/tiete/TiETeTentacle.mp4', title: 'Tentáculo', description: 'Animação do tentáculo emergindo da areia durante a batalha.', poster: '/assets/projects/tiete/TiETeTentaclePoster.webp' },
+  { src: '/assets/projects/tiete/TiETeCameowraoExplosion.mp4', title: 'Explosão de Cameowrao', description: 'Efeito de explosão disparado quando Cameowrao ataca.', poster: '/assets/projects/tiete/TiETeCameowraoExplosionPoster.webp' },
+],
     title: 'Ti & Tê',
     platform: 'pc',
     engine: 'Unity',
@@ -63,6 +70,21 @@ featured: { src: '/assets/projects/tiete/TiETeGame.mp4', type: 'video', label: '
     number: '03',
     cover: '/assets/projects/tiete/Capa.webp',
     introImage: '/assets/projects/tiete/TiETeMain.webp',
+  },
+  {
+    visible: true,
+    id: 'helixrush',
+    about: 'Gire a torre e guie a bola pelas aberturas entre as plataformas, evitando as áreas mortais. A torre é gerada proceduralmente e não tem fim: cada fase abre um portal para um novo mundo, como fortaleza medieval, realidade virtual, cyberpunk, laboratório químico e steampunk, cada um com visual e mecânicas próprias. Ao atravessar três plataformas seguidas, o jogador ativa o Rush e quebra tudo pelo caminho. Feito em Three.js, roda no navegador e também como aplicativo Android offline.',
+featured: { src: '/assets/projects/helixrush/HelixRushGameplay.mp4', type: 'video', label: 'Gameplay de Helix Rush passando por todos os mundos', poster: '/assets/projects/helixrush/HelixRushMenu.webp' },
+    title: 'Helix Rush',
+    platform: 'both',
+    engine: 'Three.js',
+    dimension: '3D',
+    category: 'ARCADE / HIPERCASUAL',
+    description: 'Gire a torre e deixe a bola cair por uma espiral infinita. Cada fase abre um portal para um mundo diferente, e três quedas seguidas ativam o Rush.',
+    number: '04',
+    cover: '/assets/projects/helixrush/HelixRushCyber.webp',
+    introImage: '/assets/projects/helixrush/HelixRushMenu.webp',
   },
 ];
 

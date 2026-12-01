@@ -95,6 +95,22 @@ function ProjectDialog({ project, onClose }: { project: Project; onClose: () => 
             <section className="project-about" aria-labelledby="project-about-title">
               <h3 id="project-about-title">Sobre o jogo</h3><p>{project.about}</p>
             </section>
+            {project.videos && project.videos.length > 0 && (
+              <section aria-labelledby="project-videos-title">
+                <h3 id="project-videos-title" className="project-gallery-heading">Vídeos</h3>
+                <div className="project-video-grid">
+                  {project.videos.map((video) => (
+                    <figure key={video.src} className="project-video-card">
+                      <video controls playsInline poster={video.poster ? assetUrl(video.poster) : undefined} preload={video.poster ? 'none' : 'metadata'} aria-label={`${project.title} — ${video.title}`}>
+                        <source src={assetUrl(video.src)} type={video.src.endsWith('.webm') ? 'video/webm' : 'video/mp4'} />
+                        Seu navegador não suporta este vídeo. <a href={assetUrl(video.src)}>Baixar vídeo</a>
+                      </video>
+                      <figcaption><strong>{video.title}</strong><span>{video.description}</span></figcaption>
+                    </figure>
+                  ))}
+                </div>
+              </section>
+            )}
             <section aria-labelledby="project-gallery-title">
               <h3 id="project-gallery-title" className="project-gallery-heading">Galeria</h3>
               <div className="project-image-grid">
