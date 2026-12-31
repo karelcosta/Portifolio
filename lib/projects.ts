@@ -86,6 +86,27 @@ featured: { src: '/assets/projects/helixrush/HelixRushGameplay.mp4', type: 'vide
     cover: '/assets/projects/helixrush/HelixRushCyber.webp',
     introImage: '/assets/projects/helixrush/HelixRushMenu.webp',
   },
+  {
+    visible: true,
+    id: 'gaia',
+    about: 'Após o fim de um relacionamento, o protagonista mergulha na própria mente e revive memórias fragmentadas para alimentar Gaia, uma entidade em forma de árvore que promete recriar os sentimentos que ele perdeu. Para avançar, o jogador usa a luz para projetar pedras e plataformas, abrindo caminho por ruínas, bosques e cachoeiras. Concebido em três atos, o jogo mistura cenários 3D com arte 2D e texturas pintadas à mão, e discute a dependência emocional da inteligência artificial generativa. Projeto de TCC em Design de Games do Estúdio Catfeinados, com inspirações como GRIS, Moonleap e Planet of Lana. Participei do projeto como programador.',
+featured: { src: '/assets/projects/gaia/GaiaPuzzlesDeLuz.mp4', type: 'video', label: 'Gameplay dos puzzles de luz de GAIA', poster: '/assets/projects/gaia/GaiaDuasLuzes.webp' },
+videos: [
+  { src: '/assets/projects/gaia/GaiaMenuCapela.mp4', title: 'Menu e capela', description: 'Da tela inicial à capela, espaço que representa a mente do protagonista, e às ruínas escuras.', poster: '/assets/projects/gaia/GaiaCapela.webp' },
+  { src: '/assets/projects/gaia/GaiaCutsceneFloresta.mp4', title: 'Cutscene e floresta', description: 'Uma lembrança do casal, contada em quadros ilustrados, leva à exploração do bosque.', poster: '/assets/projects/gaia/GaiaCutsceneFlorestaPoster.webp' },
+  { src: '/assets/projects/gaia/GaiaPlataformas.mp4', title: 'Plataformas e cutscene', description: 'Subida pelas plataformas projetadas até o lago no topo, onde uma nova memória é revelada.', poster: '/assets/projects/gaia/GaiaTopoCeuRosa.webp' },
+  { src: '/assets/projects/gaia/GaiaRetornoMemoria.mp4', title: 'Retorno com a memória', description: 'O protagonista atravessa o bosque de volta e entrega a memória às raízes na clareira.', poster: '/assets/projects/gaia/GaiaMemoria.webp' },
+],
+    title: 'GAIA',
+    platform: 'pc',
+    engine: 'Unity',
+    dimension: '3D',
+    category: 'PUZZLE / AVENTURA NARRATIVA',
+    description: 'Explore memórias de um amor que terminou e use a luz para abrir caminho. Um puzzle narrativo sobre perda, apego e a tentativa de substituir alguém por uma IA.',
+    number: '05',
+    cover: '/assets/projects/gaia/GaiaMenu.webp',
+    introImage: '/assets/projects/gaia/GaiaMenu.webp',
+  },
 ];
 
 // Associa os dados de cada projeto aos arquivos de mídia cadastrados no JSON.

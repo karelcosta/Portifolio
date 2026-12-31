@@ -258,5 +258,105 @@
         "label": "Rush ativado na transição entre mundos"
       }
     ]
+  },
+  {
+    "id": "gaia",
+    "media": [
+      {
+        "src": "/assets/projects/gaia/GaiaMenu.webp",
+        "type": "image",
+        "label": "Tela inicial"
+      },
+      {
+        "src": "/assets/projects/gaia/GaiaCapela.webp",
+        "type": "image",
+        "label": "Capela e vitral iluminado"
+      },
+      {
+        "src": "/assets/projects/gaia/GaiaRuinas.webp",
+        "type": "image",
+        "label": "Luz do protagonista nas ruínas"
+      },
+      {
+        "src": "/assets/projects/gaia/GaiaClareira.webp",
+        "type": "image",
+        "label": "Clareira das raízes"
+      },
+      {
+        "src": "/assets/projects/gaia/GaiaLuzDourada.webp",
+        "type": "image",
+        "label": "Luz dourada no bosque"
+      },
+      {
+        "src": "/assets/projects/gaia/GaiaPonte.webp",
+        "type": "image",
+        "label": "Ponte sobre o lago"
+      },
+      {
+        "src": "/assets/projects/gaia/GaiaPedraProjetada.webp",
+        "type": "image",
+        "label": "Pedra projetada pela luz"
+      },
+      {
+        "src": "/assets/projects/gaia/GaiaPlataforma.webp",
+        "type": "image",
+        "label": "Travessia entre plataformas"
+      },
+      {
+        "src": "/assets/projects/gaia/GaiaProjecao.webp",
+        "type": "image",
+        "label": "Projeção de uma nova plataforma"
+      },
+      {
+        "src": "/assets/projects/gaia/GaiaDuasLuzes.webp",
+        "type": "image",
+        "label": "Puzzle com duas luzes"
+      },
+      {
+        "src": "/assets/projects/gaia/GaiaRastroDeLuz.webp",
+        "type": "image",
+        "label": "Rastro de luz"
+      },
+      {
+        "src": "/assets/projects/gaia/GaiaPedraGrande.webp",
+        "type": "image",
+        "label": "Projeção de uma pedra maior"
+      },
+      {
+        "src": "/assets/projects/gaia/GaiaSubida.webp",
+        "type": "image",
+        "label": "Subida pelas plataformas"
+      },
+      {
+        "src": "/assets/projects/gaia/GaiaTopoCeuRosa.webp",
+        "type": "image",
+        "label": "Topo ao pôr do sol"
+      },
+      {
+        "src": "/assets/projects/gaia/GaiaPontePorDoSol.webp",
+        "type": "image",
+        "label": "Ponte ao pôr do sol"
+      },
+      {
+        "src": "/assets/projects/gaia/GaiaCutscene.webp",
+        "type": "image",
+        "label": "Cutscene em quadros ilustrados"
+      },
+      {
+        "src": "/assets/projects/gaia/GaiaRaizes.webp",
+        "type": "image",
+        "label": "Raízes na clareira"
+      },
+      {
+        "src": "/assets/projects/gaia/GaiaMemoria.webp",
+        "type": "image",
+        "label": "Memória entregue na clareira"
+      },
+      {
+        "src": "/assets/projects/gaia/GaiaEquipe.webp",
+        "type": "image",
+        "label": "Equipe do Estúdio Catfeinados"
+      }
+    ]
   }
 ]
