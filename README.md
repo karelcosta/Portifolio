@@ -1,5 +1,7 @@
 # Portfólio
 
+**Acesse o site: https://karelcosta.github.io/Portifolio/**
+
 Next.js + React + TypeScript, com exportação estática para GitHub Pages.
 
 ## Executar
