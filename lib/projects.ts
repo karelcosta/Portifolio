@@ -74,7 +74,7 @@ videos: [
   {
     visible: true,
     id: 'helixrush',
-    about: 'Gire a torre e guie a bola pelas aberturas entre as plataformas, evitando as áreas mortais. A torre é gerada proceduralmente e não tem fim: cada fase abre um portal para um novo mundo, como fortaleza medieval, realidade virtual, cyberpunk, laboratório químico e steampunk, cada um com visual e mecânicas próprias. Ao atravessar três plataformas seguidas, o jogador ativa o Rush e quebra tudo pelo caminho. Feito em Three.js, roda no navegador e também como aplicativo Android offline.',
+    about: 'Gire a torre e guie a bola pelas aberturas entre as plataformas, evitando as áreas mortais. A torre é gerada proceduralmente e pode ser jogada em 100 fases com dificuldade crescente, em um desafio diário ou no modo ilimitado. Portais levam a novos mundos, como fortaleza medieval, realidade virtual, cyberpunk, laboratório químico e steampunk, cada um com visual e mecânicas próprias. Ao atravessar três plataformas seguidas, o jogador ativa o Rush e quebra tudo pelo caminho. Feito em Three.js, roda no navegador e também como aplicativo Android offline.',
 featured: { src: '/assets/projects/helixrush/HelixRushGameplay.mp4', type: 'video', label: 'Gameplay de Helix Rush passando por todos os mundos', poster: '/assets/projects/helixrush/HelixRushMenu.webp' },
     title: 'Helix Rush',
     platform: 'both',
@@ -106,6 +106,25 @@ videos: [
     number: '05',
     cover: '/assets/projects/gaia/GaiaMenu.webp',
     introImage: '/assets/projects/gaia/GaiaMenu.webp',
+  },
+  {
+    visible: true,
+    id: 'skystack',
+    about: 'O guindaste balança cada andar e o jogador escolhe o momento certo de soltá-lo. Encaixes perfeitos em sequência aumentam a pontuação e estabilizam a torre; pousos tortos deslocam o centro de massa até o prédio desabar. A cada dez andares, a arquitetura, a cidade ao fundo e o céu mudam entre cinco estilos: clássico, moderno, steampunk, quimiopunk e cyberpunk. A dificuldade cresce com a altura, com pêndulo mais rápido e balanço do vento. Feito em Three.js, roda no navegador e também como aplicativo Android offline.',
+featured: { src: '/assets/projects/skystack/SkyStackEstilos.mp4', type: 'video', label: 'Gameplay de Sky Stack passando pelos cinco estilos', poster: '/assets/projects/skystack/SkyStackCyberpunk.webp' },
+videos: [
+  { src: '/assets/projects/skystack/SkyStackInicio.mp4', title: 'Primeiros andares', description: 'Do menu à sequência de encaixes perfeitos, até a chegada ao segundo estilo.', poster: '/assets/projects/skystack/SkyStackCombo.webp' },
+  { src: '/assets/projects/skystack/SkyStackDesabamento.mp4', title: 'Desabamento', description: 'Pousos tortos seguidos tiram a torre do equilíbrio até ela cair.', poster: '/assets/projects/skystack/SkyStackDesabamento.webp' },
+],
+    title: 'Sky Stack',
+    platform: 'both',
+    engine: 'Three.js',
+    dimension: '3D',
+    category: 'ARCADE / HIPERCASUAL',
+    description: 'Solte cada andar no momento certo e erga a torre mais alta da cidade. A cada dez andares, um novo estilo; a cada erro, o risco de tudo desabar.',
+    number: '06',
+    cover: '/assets/projects/skystack/SkyStackSteampunk.webp',
+    introImage: '/assets/projects/skystack/SkyStackMenu.webp',
   },
 ];
 

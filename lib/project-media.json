@@ -225,27 +225,37 @@
       {
         "src": "/assets/projects/helixrush/HelixRushMenu.webp",
         "type": "image",
-        "label": "Tela inicial na fortaleza medieval"
+        "label": "Tela inicial com os modos de jogo"
+      },
+      {
+        "src": "/assets/projects/helixrush/HelixRushFases.webp",
+        "type": "image",
+        "label": "Seleção de fases"
+      },
+      {
+        "src": "/assets/projects/helixrush/HelixRushTutorial.webp",
+        "type": "image",
+        "label": "Tutorial com gesto de arrastar"
       },
       {
         "src": "/assets/projects/helixrush/HelixRushFantasy.webp",
         "type": "image",
-        "label": "Mundo de fantasia"
+        "label": "Fortaleza com ponte levadiça"
       },
       {
         "src": "/assets/projects/helixrush/HelixRushVR.webp",
         "type": "image",
-        "label": "Mundo de realidade virtual"
+        "label": "Realidade virtual e portal para o próximo mundo"
       },
       {
         "src": "/assets/projects/helixrush/HelixRushSteam.webp",
         "type": "image",
-        "label": "Mundo steampunk"
+        "label": "Rush ativado no mundo steampunk"
       },
       {
         "src": "/assets/projects/helixrush/HelixRushChem.webp",
         "type": "image",
-        "label": "Mundo do laboratório químico"
+        "label": "Mundo quimiopunk com ácido"
       },
       {
         "src": "/assets/projects/helixrush/HelixRushClassic.webp",
@@ -255,7 +265,27 @@
       {
         "src": "/assets/projects/helixrush/HelixRushRush.webp",
         "type": "image",
-        "label": "Rush ativado na transição entre mundos"
+        "label": "Rush ativado na chegada ao portal"
+      },
+      {
+        "src": "/assets/projects/helixrush/HelixRushPortal.webp",
+        "type": "image",
+        "label": "Travessia do portal para o cyberpunk"
+      },
+      {
+        "src": "/assets/projects/helixrush/HelixRushDiario.webp",
+        "type": "image",
+        "label": "Desafio diário"
+      },
+      {
+        "src": "/assets/projects/helixrush/HelixRushConcluida.webp",
+        "type": "image",
+        "label": "Fase concluída com moedas"
+      },
+      {
+        "src": "/assets/projects/helixrush/HelixRushConfig.webp",
+        "type": "image",
+        "label": "Configurações"
       }
     ]
   },
@@ -356,6 +386,66 @@
         "src": "/assets/projects/gaia/GaiaEquipe.webp",
         "type": "image",
         "label": "Equipe do Estúdio Catfeinados"
+      }
+    ]
+  },
+  {
+    "id": "skystack",
+    "media": [
+      {
+        "src": "/assets/projects/skystack/SkyStackMenu.webp",
+        "type": "image",
+        "label": "Tela inicial"
+      },
+      {
+        "src": "/assets/projects/skystack/SkyStackCombo.webp",
+        "type": "image",
+        "label": "Primeiros andares perfeitos"
+      },
+      {
+        "src": "/assets/projects/skystack/SkyStackClassico.webp",
+        "type": "image",
+        "label": "Estilo clássico"
+      },
+      {
+        "src": "/assets/projects/skystack/SkyStackModerno.webp",
+        "type": "image",
+        "label": "Estilo moderno"
+      },
+      {
+        "src": "/assets/projects/skystack/SkyStackSteampunk.webp",
+        "type": "image",
+        "label": "Estilo steampunk"
+      },
+      {
+        "src": "/assets/projects/skystack/SkyStackQuimiopunk.webp",
+        "type": "image",
+        "label": "Estilo quimiopunk"
+      },
+      {
+        "src": "/assets/projects/skystack/SkyStackCyberpunk.webp",
+        "type": "image",
+        "label": "Estilo cyberpunk"
+      },
+      {
+        "src": "/assets/projects/skystack/SkyStackInstavel.webp",
+        "type": "image",
+        "label": "Aviso de torre instável"
+      },
+      {
+        "src": "/assets/projects/skystack/SkyStackDesabamento.webp",
+        "type": "image",
+        "label": "Torre desabando"
+      },
+      {
+        "src": "/assets/projects/skystack/SkyStackFim.webp",
+        "type": "image",
+        "label": "Fim de jogo"
+      },
+      {
+        "src": "/assets/projects/skystack/SkyStackConfig.webp",
+        "type": "image",
+        "label": "Configurações"
       }
     ]
   }
